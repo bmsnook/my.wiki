@@ -20,7 +20,7 @@ The closest Python offers to a familiar printf:
 `>>> print("You can round pi (%f) to an integer (%d)." %(pi,pi))`  
 `You can round pi (3.141593) to an integer (3).`  
 
-Trying to extend pi past 15 decimal places will make your eyes bleed, or at least cry, if you've memorized pi at all:  
+Trying to extend pi past 15 decimal places will make your eyes bleed, or at least cry, if you've memorized pi at all. Avoid crying by limiting to 15 places, which is also the default for str and repr, apparently.  
 `>>> print("You can extend how far to extend pi (%.15f)." %pi)`  
 `You can extend how far to extend pi (3.141592653589793).`  
 `>>> print("Interestingly, a string shows more of pi by default: %s" %pi)`  
