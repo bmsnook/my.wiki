@@ -1,5 +1,4 @@
 ## Printing Strings
-
 `a1 = "me"  `  
 `a2 = "you"  `  
 `print(f"It's just {a1} and {a2}, kid.")  `  
