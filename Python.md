@@ -28,5 +28,3 @@ Trying to extend pi past 15 decimal places will make your eyes bleed, or at leas
 `>>> print(f"Using repr( ) in this case makes not a difference: {repr(pi)}.")`  
 `Using repr( ) in this case makes not a difference: 3.141592653589793.`  
 
-> >>> print(f"Using repr( ) in this case makes not a difference: {repr(pi)}.")
-> Using repr( ) in this case makes not a difference: 3.141592653589793.
