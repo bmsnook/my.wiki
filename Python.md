@@ -31,7 +31,7 @@ Trying to extend pi past 15 decimal places will make your eyes bleed, or at leas
 
 ### Simulating printf (part 2: printing without newline)  
 Add an `end=''` argument to print to prevent a CR/LF and add `flush=True` to prevent buffering.  
-`for i in range(0,10):p(2)`  
-`  print('.', end='', flush=True)`  
-`  time.sleep(2)`  
+`for i in range(0,10):`  
+`  print('.', end='', flush=True)`  
+`  time.sleep(2)`  
 
