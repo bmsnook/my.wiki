@@ -10,7 +10,7 @@ At least in Python 3.6.4:
 all print  
 `It's just me and you, kid.`  
 
-It's not quite printf, but it works:
+It's not quite printf, but it works:  
 `>>> print("The value of pi is %02f" % pi)`  
 `The value of pi is 3.141593`  
 `>>> print("The value of pi is %.2f" % pi)`  
