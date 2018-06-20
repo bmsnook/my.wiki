@@ -26,8 +26,8 @@ Trying to extend pi past 15 decimal places will make your eyes bleed, or at leas
 `You can extend how far to extend pi (3.141592653589793).`  
 `>>> print("Interestingly, a string shows more of pi by default: %s" %pi)`  
 `Interestingly, a string shows more of pi by default: 3.141592653589793`  
-`>>> print(f"Using repr( ) in this case makes not a difference: {repr(pi)}.")`  
-`Using repr( ) in this case makes not a difference: 3.141592653589793.`  
+`>>> print(f"Using repr() is predictably the same: {repr(pi)}.")`  
+`Using repr() is predictably the same: 3.141592653589793.`  
 
 ### Simulating printf (part 2: printing without newline)  
 Add an `end=''` argument to print to prevent a CR/LF and add `flush=True` to prevent buffering.  
