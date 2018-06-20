@@ -1,4 +1,7 @@
+# Printing
+
 ## Printing Strings
+### Mixing Variables With Strings
 At least in Python 3.6.4:
 `a1 = "me"  `  
 `a2 = "you"  `  
@@ -10,6 +13,7 @@ At least in Python 3.6.4:
 all print  
 `It's just me and you, kid.`  
 
+## You Don't Know What You Have 'Til It's Gone (printf)
 ### Simulating printf (part 1: variables)  
 The closest Python offers to a familiar printf:  
 `>>> print("The value of pi is %02f" % pi)`  
