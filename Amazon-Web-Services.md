@@ -1,3 +1,6 @@
+## Authenticate to AWS  
+https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html
+
 ## Rename an S3 bucket  
 **Don't use any periods in bucket names, or Amazon's SSL/TLS certs won't work!**  
 
