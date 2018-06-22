@@ -14,5 +14,5 @@ Install!
 Remember to add permisisons for local non-root user to run docker commands  
 `` sudo usermod -aG docker `whoami` ``  
 
-Work I've done with Docker (Dockerfile, yaml) is on [https://github.com/bmsnook/docker/wiki](https://github.com/bmsnook/docker/wiki).
+Work I've done with Docker (Dockerfile, yaml) will be on [https://github.com/bmsnook/docker/wiki](https://github.com/bmsnook/docker/wiki).
 
