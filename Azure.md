@@ -1,3 +1,6 @@
+## Dashboard / Portal
+https://portal.azure.com/?feature.quickstart=false  
+
 ## Setting up a Docker testbed on Ubuntu in Azure
 `sudo apt-get remove docker`  
 `sudo apt-get install docker.io`  
