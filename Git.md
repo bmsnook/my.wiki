@@ -1,3 +1,4 @@
+## Committing personal modifications to a class Dockerfile (Alpine Linux)
 `bmsnook@schiphol:~% git config --global user.email "1421890+bmsnook@users.noreply.github.com"`  
 `bmsnook@schiphol:~% git config --global user.email`  
 `1421890+bmsnook@users.noreply.github.com`  
