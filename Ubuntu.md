@@ -17,6 +17,6 @@
 `/usr/bin/dig`  
 `/usr/bin/nslookup`  
 `/usr/bin/nsupdate`  
-` dpkg -S ``which host`` `  
+` dpkg -S `which host` `  
 `bind9-host: /usr/bin/host`  
 
