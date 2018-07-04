@@ -16,3 +16,7 @@
 `bmsnook@schiphol:~/docker/alpine-ssh% git remote add origin git@github.com:bmsnook/docker.git`  
 `bmsnook@schiphol:~/docker/alpine-ssh% git push -u origin master`  
 `bmsnook@schiphol:~%`  
+
+## Including backticks in code blocks
+Use double backticks to delimit the beginning and end of code blocks, with a space between coded backticks
+``` ``RETURN_DIR = `pwd` `` ```
