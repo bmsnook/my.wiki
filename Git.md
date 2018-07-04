@@ -18,5 +18,5 @@
 `bmsnook@schiphol:~%`  
 
 ## Including backticks in code blocks
-Use double backticks to delimit the beginning and end of code blocks, with a space between coded backticks
+Use double backticks to delimit the beginning and end of code blocks, with a space between coded backticks:  
 ``` ``RETURN_DIR = `pwd` `` ```
