@@ -1,4 +1,9 @@
 ## Managing Controllers
+### Set up tutorial files  
+`TUTORIALDIR=src/devops-206718/gke_guestbook-2018-07-21-22-06`  
+`git clone https://github.com/GoogleCloudPlatform/kubernetes-engine-samples.git $TUTORIALDIR`  
+`cd $TUTORIALDIR/guestbook`  
+
 ### Remove and recreate a controller if it was accidentally created before a Service (Google Tutorial)
 `kubectl get services`  
 `kubectl create -f redis-master-service.yaml`  
