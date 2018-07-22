@@ -3,7 +3,7 @@
 `kubectl delete -f redis-master-controller.yaml`  
 `kubectl create -f redis-master-controller.yaml`  
 
-*Monitoring for External IP to be set up*
+****Monitoring for External IP to be set up  
 `brian_snook@cloudshell:~/src/devops-206718/gke_guestbook-2018-07-21-22-06/guestbook (devops-206718)$ kubectl get services --watch`  
 `NAME           TYPE           CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE`  
 `frontend       LoadBalancer   10.11.240.188   <pending>     80:32751/TCP   30s`  
