@@ -1,7 +1,14 @@
 ## Managing Controllers
 ### Remove and recreate a controller if it was accidentally created before a Service (Google Tutorial)
+`kubectl get services`  
+`kubectl create -f redis-master-service.yaml`  
 `kubectl delete -f redis-master-controller.yaml`  
 `kubectl create -f redis-master-controller.yaml`  
+
+**Viewing Info**  
+`kubectl get pods`  
+`kubectl get rc`  
+`kubectl get services`  
 
 **Monitoring for External IP to be set up**  
 `brian_snook@cloudshell:~/src/devops-206718/gke_guestbook-2018-07-21-22-06/guestbook (devops-206718)$ kubectl get services --watch`  
