@@ -19,4 +19,31 @@
 
 ## Including backticks in code blocks
 Use double backticks to delimit the beginning and end of code blocks, with a space between coded backticks:  
-``` ``RETURN_DIR = `pwd` `` ```
+``` ``RETURN_DIR = `pwd` `` ```  
+
+## Branching Code
+```
+bmsnook@schiphol:~/git/gtri% git branch output-file
+bmsnook@schiphol:~/git/gtri% git checkout output-file
+Switched to branch 'output-file'
+bmsnook@schiphol:~/git/gtri%
+bmsnook@schiphol:~/git/gtri% cat tika-extract.sh.with-output-options > tika-extract.sh
+bmsnook@schiphol:~/git/gtri% git add tika-extract.sh
+bmsnook@schiphol:~/git/gtri% git commit -m "checking in output-file options WIP"
+[output-file 2279338] checking in output-file options WIP
+ 1 file changed, 36 insertions(+), 8 deletions(-)
+bmsnook@schiphol:~/git/gtri% git branch
+  master
+* output-file
+bmsnook@schiphol:~/git/gtri% git push -u origin output-file
+Counting objects: 5, done.
+Delta compression using up to 2 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 728 bytes | 0 bytes/s, done.
+Total 3 (delta 2), reused 0 (delta 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To git@github.com:bmsnook/tika-server.git
+ * [new branch]      output-file -> output-file
+Branch output-file set up to track remote branch output-file from origin.
+bmsnook@schiphol:~/git/gtri%
+```
