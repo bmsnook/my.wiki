@@ -47,3 +47,21 @@ To git@github.com:bmsnook/tika-server.git
 Branch output-file set up to track remote branch output-file from origin.
 bmsnook@schiphol:~/git/gtri%
 ```
+
+A zsh function to diff the last two versions of a file:
+
+```
+gdiff () {
+	git log $1 | ${AWK} -v FN="$1" '/commit/{cmd=sprintf("%s %s",$2,cmd);\
+		count++;if(count>=2){exit}}
+		END{cmd=sprintf("git diff %s %s",cmd,FN);
+		print cmd; system(cmd);close(cmd)}'
+}
+```
+
+# References:
+
+## Comparisons / Diffs
+
+https://www.cloudbees.com/blog/git-diff-a-complete-comparison-tutorial-for-git
+
