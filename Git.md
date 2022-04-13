@@ -67,3 +67,4 @@ gdiff () {
 
 https://www.cloudbees.com/blog/git-diff-a-complete-comparison-tutorial-for-git
 
+https://git-scm.com/docs/git-diff
