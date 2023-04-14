@@ -1,4 +1,4 @@
-## Installing gh
+## Installing gh (MacOS)
 brew install gh
 
 ## Setting up gh
